@@ -49,14 +49,14 @@ export function runShifts(from: number, to: number) {
 }
 
 /** Числа модели, которым не нашлось опубликованного аналога, — для контекста. */
-export function context(): { feedGradePct: number; recoveryPct: number } {
-  const r = runShifts(seedFrom, seedTo);
+export function context(from = seedFrom, to = seedTo): { feedGradePct: number; recoveryPct: number } {
+  const r = runShifts(from, to);
   return { feedGradePct: (r.cuFeedT / r.feedT) * 100, recoveryPct: (r.cuConcT / r.cuFeedT) * 100 };
 }
 
-export function checks(): Check[] {
+export function checks(from = seedFrom, to = seedTo): Check[] {
   const cfg = DEFAULT_CONFIG;
-  const r = runShifts(seedFrom, seedTo);
+  const r = runShifts(from, to);
   const feedTph = r.feedT / r.hours;
   const lineMtYear = (feedTph * HOURS_PER_YEAR) / 1e6;
   // Медь из сульфида по всему руднику — это две линии; модель считает одну.

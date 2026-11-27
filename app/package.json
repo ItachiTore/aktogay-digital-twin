@@ -10,7 +10,8 @@
     "test": "vitest run",
     "bench": "tsx scripts/bench.ts",
     "sensors": "tsx scripts/sensors-md.ts",
-    "calibrate": "tsx scripts/calibrate.ts"
+    "calibrate": "tsx scripts/calibrate.ts",
+    "experiment": "tsx scripts/experiment.ts"
   },
   "dependencies": {
     "leaflet": "^1.9.4",

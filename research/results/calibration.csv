@@ -1,0 +1,6 @@
+indicator,unit,published,model,deviation_pct,tolerance_pct,within_tolerance,source
+"Переработка сульфидной руды, одна линия","млн т/год",25,26.28,5.12,10,yes,"Mining Technology: «double sulphide ore processing capacity from 25Mt to 50Mt»"
+"Переработка сульфидной руды, две линии","млн т/год",50,52.56,5.12,10,yes,"Mining Technology, там же"
+"Медь в концентрате, две линии","тыс. т/год",170,161.53,-4.982,25,yes,"Mining Technology: «increase copper production from sulphide ore to 170,000t between 2022 and 2027»"
+"Производительность экскаватора на сульфиде","т/ч",2700,2640,-2.222,15,yes,"Горная промышленность: парк Hitachi, в т. ч. EX5600-6; заявленные 2700–3700 т/ч"
+"Грузоподъёмность самосвала","т",240,220,-8.333,12,yes,"Вести Семей: 17 × CAT 793 (240+ т), 18 × CAT 785, 2 × CAT 777"
